@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gym management system | Mubeen Khan</title>
-<meta name="description" content="Custom software for a working gym: members, plans, attendance and billing, built to the client's requirements and running locally on their machine.">
+<meta name="description" content="Custom Windows software for a working gym: fingerprint attendance, memberships, payments and WhatsApp reminders, built to the client's requirements and running on the gym's own PC.">
 <meta property="og:title" content="Gym management system | Mubeen Khan">
-<meta property="og:description" content="Custom software for a working gym: members, plans, attendance and billing, built to the client's requirements and running locally on their machine.">
+<meta property="og:description" content="Custom Windows software for a working gym: fingerprint attendance, memberships, payments and WhatsApp reminders, built to the client's requirements and running on the gym's own PC.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f4f5f7">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -43,39 +43,42 @@
       </div>
     </div>
     <h1>Gym management system</h1>
-    <p class="lead">Custom software for a working gym: members, plans, attendance and billing, built to the client's requirements and running locally on their machine.</p>
+    <p class="lead">Custom Windows software for a working gym: fingerprint attendance, memberships, payments and WhatsApp reminders, built to the client's requirements and running on the gym's own PC.</p>
     <p><span class="pill pill-live">Delivered</span></p>
     
   </div>
 
   <div class="facts">
-    <div><b>Platform</b><span>Windows desktop</span></div>
+    <div><b>Platform</b><span>Windows desktop, on the gym's own PC</span></div>
+    <div><b>Stack</b><span>C#, .NET, SQLite, Node.js for WhatsApp</span></div>
     <div><b>Client</b><span>Confidential</span></div>
-    <div><b>Role</b><span>Sole developer: requirements, build, delivery</span></div>
-    <div><b>Status</b><span>Delivered to the client</span></div>
+    <div><b>Role</b><span>Sole developer: requirements, build, on-site install, updates</span></div>
+    <div><b>Status</b><span>Delivered, on version 1.17</span></div>
   </div>
 
   
 
   <div class="prose">
     <h2>The problem</h2>
-    <p>A gym runs on membership dates, plan renewals and who walked in today. Handled on paper or in a spreadsheet, the failure is always the same: renewals get missed, and a missed renewal is revenue that never arrives.</p>
-    <p>Off-the-shelf gym software is mostly cloud subscriptions built for chains, priced per location, and useless the moment the internet at the front desk goes down.</p>
+    <p>A gym runs on membership dates, renewals, part payments and who walked in today. Handled on paper or in a spreadsheet, the failure is always the same: renewals get missed, and a missed renewal is revenue that never arrives.</p>
+    <p>This gym already had a fingerprint terminal on the wall and another vendor's software reading it. The brief was software built around how they work, running on their own PC, without disturbing anything already in place.</p>
 
     <h2>What I built</h2>
     <ul>
-      <li><strong>Member and plan management:</strong> who is on which plan and when it ends, which is what the whole business runs on.</li>
-      <li><strong>Attendance</strong>, captured at the desk in the few seconds a member is standing there. If check-in is slow, staff stop doing it and the data dies.</li>
-      <li><strong>Billing and renewals</strong>, so a lapse is visible before it becomes a lost member rather than after.</li>
-      <li><strong>Runs offline on the machine at the desk.</strong> No connection required to sign someone in.</li>
+      <li><strong>Attendance straight from the fingerprint terminal.</strong> Every member enrolled on the device imports as a member, and punches are read off it on a timer. Nobody types in who came in.</li>
+      <li><strong>Memberships, renewals and part payments.</strong> Plans, discounts, renewal chains and partly paid memberships, with the balance worked out from the payments rather than stored, so it cannot drift from the cash drawer.</li>
+      <li><strong>Finance the owner already knew.</strong> Invoices, day-wise and month-wise collections, expenses and a summary, laid out to match the screens the staff were used to.</li>
+      <li><strong>WhatsApp reminders.</strong> Payment reminders go to members before their due date, and the owner gets one summary of the day, with no per-message fee.</li>
+      <li><strong>Runs offline on the machine at the desk.</strong> A local database, no internet needed to sign someone in, and a backup is a file copy. It updates itself when I ship a fix.</li>
     </ul>
 
     <h2>The hard part</h2>
-    <p>Client software is a different job from your own product. The brief comes from how the gym already works, and the software has to fit the staff rather than retrain them.</p>
+    <p>The fingerprint terminal is live, in production, and shared with the other vendor's software. The usual way to read these devices is to read the log and then clear it, which would have deleted punches the other software had not seen yet. So my software never writes to the terminal at all: it stores every punch before moving on, re-reads an overlapping window on every poll, and ignores duplicates, so a log cleared by someone else loses nothing.</p>
+    <p>Most of it was built before I could touch the real device, against a simulated terminal driven by the same code that runs on site, with 47 automated checks on the data layer and 27 on the attendance poller.</p>
     <p>The client's name stays confidential until they are happy to be named. Happy to walk through the system in a call.</p>
 
     <h2>Where it is now</h2>
-    <p>Delivered to the client and running locally at the gym, built to their requirements. I intend to build the same system out as a hosted product for independent gyms. The problem is the same everywhere, and the existing options are priced for chains.</p>
+    <p>Delivered and in daily use at the gym, on version 1.17. Fixes and new features reach the front-desk PC through its built-in updater.</p>
   </div>
 
   <div class="next">

@@ -3,27 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mubeen Khan — B2B tools for developers and marketers</title>
-<meta name="description" content="Indie developer building B2B tools: Screenshotline, a screenshot API for developers, and Longrun, a Meta Ad Library extension for marketers — plus apps shipped to Google Play and the Microsoft Store, all built solo.">
+<title>Mubeen Khan: B2B tools for developers and marketers</title>
+<meta name="description" content="Indie developer building B2B tools: Screenshotline, a screenshot API for developers, and Longrun, a Meta Ad Library extension for marketers. Plus apps shipped to Google Play and the Microsoft Store, all built solo.">
 <meta name="author" content="Mohammed Abdul Mubeen Khan">
 <link rel="canonical" href="https://mamubeenkhan.github.io/Personal-Website/">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Mubeen Khan — B2B tools for developers and marketers">
-<meta property="og:description" content="Screenshotline for developers, Longrun for marketers — and six more products shipped to real app stores. Built and run solo.">
+<meta property="og:title" content="Mubeen Khan: B2B tools for developers and marketers">
+<meta property="og:description" content="Screenshotline for developers, Longrun for marketers, and six more products shipped. Built and run solo.">
 <meta property="og:image" content="images/apps/spendpedia-icon.png">
 <meta name="twitter:card" content="summary">
 
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#07080b">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f4f5f7">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"></noscript>
 <link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="images/mubeen.webp" type="image/webp">
 
 <script type="application/ld+json">
 {
@@ -31,10 +33,11 @@
   "@type": "Person",
   "name": "Mohammed Abdul Mubeen Khan",
   "alternateName": "Mubeen Khan",
-  "jobTitle": "Indie software developer — B2B tools",
+  "jobTitle": "Indie software developer, B2B tools",
   "email": "mailto:mamubeenkhan@gmail.com",
   "telephone": "+918328681249",
   "url": "https://mamubeenkhan.github.io/Personal-Website/",
+  "image": "https://mamubeenkhan.github.io/Personal-Website/images/mubeen.png",
   "sameAs": [
     "https://github.com/MAMubeenKhan",
     "https://www.upwork.com/freelancers/~01b1a4192e5a8aa284"
@@ -58,302 +61,252 @@
   </div>
 </header>
 
+<main>
+
+<!-- Hero. Modelled on the indie-maker homepages (levels.io, marclou.com):
+     a face, one sentence that says what I do, and the shipped products
+     themselves as the visual. The dock is every product on the site, so the
+     claim and its evidence share one screen. -->
 <section class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+    <div class="hello rise" style="--i:0">
+      <img class="avatar" src="images/mubeen.webp" alt="Mubeen Khan" width="64" height="64">
       <div>
-        <p class="eyebrow">Indie software · India</p>
-        <h1>I build B2B tools for developers and marketers.</h1>
-        <p class="lead">
-          Screenshotline, a screenshot API that survives production, and Longrun,
-          which makes Meta's Ad Library usable. Built and run on my own — on top
-          of six more products already shipped through real app-store review.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#products">See the products</a>
-          <a class="btn btn-ghost" href="#contact">Work with me</a>
-        </div>
-
-        <div class="badges">
-          <a class="badge" href="https://screenshotline.com/?ref=portfolio" target="_blank" rel="noopener">screenshotline.com · live</a>
-          <a class="badge" href="https://play.google.com/store/apps/details?id=com.spendpedia.app" target="_blank" rel="noopener">Google Play · 4 live</a>
-          <a class="badge" href="https://apps.microsoft.com/detail/9p1tsjklw82w" target="_blank" rel="noopener">Microsoft Store · live</a>
-          <span class="badge soon">Chrome Web Store · in review</span>
-          <span class="badge soon">App Store · in progress</span>
-        </div>
+        <b>Mubeen Khan</b>
+        <span>Solo developer, India</span>
       </div>
-
-      <!-- The hero shows the B2B product, not the phone apps: the headline
-           says tools for developers, so the evidence beside it has to be one.
-           The phone screens still appear in "Also shipped" below. -->
-      <figure class="browser-shot">
-        <img src="images/apps/screenshotline-home.png" alt="The screenshotline.com home page and its live demo" loading="eager" width="1280" height="800">
-        <figcaption>
-          <img src="images/apps/screenshotline-icon.svg" alt="">
-          <b>Screenshotline</b><span>· captured by itself</span>
-        </figcaption>
-      </figure>
     </div>
+
+    <h1>I build B2B tools for developers and marketers.</h1>
+
+    <p class="lead rise" style="--i:2">
+      Screenshotline, a screenshot API that survives production, and Longrun,
+      which makes Meta's Ad Library usable. Built and run on my own.
+    </p>
+
+    <div class="hero-actions rise" style="--i:3">
+      <a class="btn btn-primary" href="#products">See the products</a>
+      <a class="btn btn-line" href="#contact">Email me</a>
+    </div>
+    </div>
+
+    <ul class="dock rise" style="--i:4" aria-label="Everything I have shipped">
+      <li><a href="work/screenshotline.html"><img src="images/apps/screenshotline-icon.svg" alt="" width="56" height="56"><span>Screenshot&shy;line</span></a></li>
+      <li><a href="work/longrun.html"><img src="images/apps/adlib-icon.webp" alt="" width="56" height="56"><span>Longrun</span></a></li>
+      <li><a href="work/hushthem.html"><img src="images/apps/hushthem-icon.webp" alt="" width="56" height="56"><span>HushThem</span></a></li>
+      <li><a href="work/spendpedia.html"><img src="images/apps/spendpedia-icon.webp" alt="" width="56" height="56"><span>Spend&shy;pedia</span></a></li>
+      <li><a href="work/flaris.html"><img src="images/apps/flaris-icon.webp" alt="" width="56" height="56"><span>Flaris</span></a></li>
+      <li><a href="work/cuepaste.html"><img src="images/apps/cuepaste-icon.webp" alt="" width="56" height="56"><span>CuePaste</span></a></li>
+      <li><a href="work/riverside-files.html"><img src="images/apps/riverside-icon.webp" alt="" width="56" height="56"><span>Riverside</span></a></li>
+      <li><a href="work/gym-management.html"><span class="mono-tile" aria-hidden="true">GM</span><span>Gym system</span></a></li>
+    </ul>
   </div>
 </section>
 
-<section class="numbers">
+<!-- Numbers instead of adjectives. Each one is checkable in a case study. -->
+<section class="numbers" aria-label="In numbers">
   <div class="wrap">
-    <div><span class="stat-n">8</span><span class="stat-l">products shipped</span></div>
-    <div><span class="stat-n">182/182</span><span class="stat-l">real sites Screenshotline must capture, captured</span></div>
-    <div><span class="stat-n">878</span><span class="stat-l">automated tests on Longrun</span></div>
-    <div><span class="stat-n">2,115</span><span class="stat-l">ads parsed where Meta showed 491</span></div>
-    <div><span class="stat-n">4</span><span class="stat-l">app stores</span></div>
+    <dl class="stats">
+      <div><dt>products shipped, solo</dt><dd>8</dd></div>
+      <div><dt>real sites Screenshotline must capture, captured</dt><dd>182/182</dd></div>
+      <div><dt>ads Longrun parsed where Meta showed 491</dt><dd>2,115</dd></div>
+      <div><dt>automated tests on Longrun</dt><dd>878</dd></div>
+    </dl>
+    <p class="stores">
+      <span>Live on</span>
+      <a href="https://screenshotline.com/?ref=portfolio" target="_blank" rel="noopener">screenshotline.com</a>
+      <a href="https://play.google.com/store/apps/details?id=com.spendpedia.app" target="_blank" rel="noopener">Google Play (4 apps)</a>
+      <a href="https://apps.microsoft.com/detail/9p1tsjklw82w" target="_blank" rel="noopener">Microsoft Store</a>
+      <a href="https://chromewebstore.google.com/detail/longrun-%E2%80%94-meta-ad-library/ompljaipiidnjmflgbbohphhinicpebi" target="_blank" rel="noopener">Chrome Web Store</a>
+      <span>App Store in progress.</span>
+    </p>
   </div>
 </section>
 
 <!-- The identity: B2B tools for people who use them at work. Two products of
-     equal weight, each featured, because together they are the point - a
-     developer tool and a marketer tool from the same maker. -->
+     equal weight but different composition, so the second does not read as a
+     copy of the first: a real screenshot for the API, the headline number for
+     the extension. -->
 <section class="section" id="products">
   <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Products</p>
+    <header class="section-head reveal">
       <h2>Tools people use at work</h2>
       <p class="lead">
-        Two B2B tools, each aimed at one job a professional does every week
-        that the obvious tools make painful. Small, sharp, and built and run by
-        one person.
+        Each one is aimed at a job a professional does every week that the
+        obvious tools make painful.
       </p>
-    </div>
+    </header>
 
-    <a class="featured reveal" href="work/screenshotline.html" style="text-decoration:none">
-      <div class="featured-body">
-        <span class="pill pill-live">Live at screenshotline.com</span>
-        <h2 style="margin:16px 0 12px">Screenshotline</h2>
-        <p class="lead" style="margin-bottom:0">
-          A screenshot API for developers that survives production — consent
-          walls, ad holes and blank captures handled, and the rendered page
-          available as Markdown for AI agents. Open source, and hosted.
-        </p>
-
-        <div class="mini-stats">
-          <div><b>182/182</b><span>real sites it must capture, captured</span></div>
-          <div><b>500</b><span>free renders a month, no card</span></div>
-          <div><b>AGPL</b><span>open source, self-hostable</span></div>
+    <article class="product reveal">
+      <div class="product-body">
+        <div class="product-title">
+          <img src="images/apps/screenshotline-icon.svg" alt="" width="44" height="44">
+          <div>
+            <h3>Screenshotline</h3>
+            <span class="meta">Screenshot API, for developers</span>
+          </div>
         </div>
-
-        <span class="btn btn-invert">Read the case study →</span>
+        <p>
+          A screenshot API that survives production. It handles consent walls,
+          ad holes and blank captures, and returns the rendered page as
+          Markdown for AI agents. Open source, and hosted.
+        </p>
+        <dl class="mini-stats">
+          <div><dt>real sites it must capture, captured</dt><dd>182/182</dd></div>
+          <div><dt>free renders a month, no card</dt><dd>500</dd></div>
+          <div><dt>open source, self-hostable</dt><dd>AGPL</dd></div>
+        </dl>
+        <div class="product-links">
+          <a class="btn btn-primary" href="work/screenshotline.html">Read the case study</a>
+          <a class="link" href="https://screenshotline.com/?ref=portfolio" target="_blank" rel="noopener">screenshotline.com ↗</a>
+          <a class="link live" href="https://status.screenshotline.com/" target="_blank" rel="noopener">Live status ↗</a>
+        </div>
       </div>
-      <div class="featured-art">
-        <figure>
-          <img class="big-icon" src="images/apps/screenshotline-icon.svg" alt="Screenshotline logo" loading="lazy">
-          <figcaption>For developers</figcaption>
-        </figure>
-      </div>
-    </a>
+      <figure class="product-shot">
+        <img src="images/apps/screenshotline-home.webp" alt="The screenshotline.com home page and its live demo" width="1280" height="800" loading="lazy">
+        <figcaption>The home page, captured by Screenshotline itself.</figcaption>
+      </figure>
+    </article>
 
-    <a class="featured reveal" href="work/longrun.html" style="text-decoration:none;margin-top:14px">
-      <div class="featured-body">
-        <span class="pill">In Chrome Web Store review</span>
-        <h2 style="margin:16px 0 12px">Longrun</h2>
-        <p class="lead" style="margin-bottom:0">
+    <article class="product product-alt reveal">
+      <div class="product-body">
+        <div class="product-title">
+          <img src="images/apps/adlib-icon.webp" alt="" width="44" height="44">
+          <div>
+            <h3>Longrun</h3>
+            <span class="meta">Chrome extension, for marketers</span>
+          </div>
+        </div>
+        <p>
           Makes Meta's Ad Library sortable, filterable and exportable for
-          marketers researching competitors — entirely inside their own
-          browser, with no server ever touching Meta.
+          marketers researching competitors. It runs entirely inside their own
+          browser, and no server of mine ever contacts Meta.
         </p>
-
-        <div class="mini-stats">
-          <div><b>2,115</b><span>ads parsed where Meta showed 491</span></div>
-          <div><b>878</b><span>tests built from real captured traffic</span></div>
-          <div><b>0</b><span>servers that ever contact Meta</span></div>
+        <dl class="mini-stats">
+          <div><dt>tests built from real captured traffic</dt><dd>878</dd></div>
+          <div><dt>servers that ever contact Meta</dt><dd>0</dd></div>
+        </dl>
+        <div class="product-links">
+          <a class="btn btn-primary" href="work/longrun.html">Read the case study</a>
+          <a class="link live" href="https://chromewebstore.google.com/detail/longrun-%E2%80%94-meta-ad-library/ompljaipiidnjmflgbbohphhinicpebi" target="_blank" rel="noopener">Chrome Web Store ↗</a>
         </div>
-
-        <span class="btn btn-invert">Read the case study →</span>
       </div>
-      <div class="featured-art">
-        <figure>
-          <img class="big-icon" src="images/apps/adlib-icon.png" alt="Longrun icon" loading="lazy">
-          <figcaption>For marketers</figcaption>
-        </figure>
+      <div class="versus" aria-label="On the same search, Meta showed 491 ads and Longrun parsed 2,115">
+        <div class="versus-row dim">
+          <span class="versus-label">Meta's Ad Library showed</span>
+          <span class="versus-n">491</span>
+          <span class="vbar" style="--w:23.2%" aria-hidden="true"></span>
+        </div>
+        <div class="versus-row">
+          <span class="versus-label">Longrun parsed</span>
+          <span class="versus-n">2,115</span>
+          <span class="vbar" style="--w:100%" aria-hidden="true"></span>
+        </div>
+        <p class="versus-note">Both counts come from the same search.</p>
       </div>
-    </a>
+    </article>
   </div>
 </section>
 
 <section class="section" id="work">
   <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">Also shipped</p>
-      <h2>Things you can download right now</h2>
+    <header class="section-head reveal">
+      <h2>Also shipped</h2>
       <p class="lead">
-        Six more products: four live on Google Play, one on the Microsoft
-        Store, one for a paying client. Not prototypes or course projects —
-        the store apps each went through real review, with the privacy
+        Four live on Google Play, one on the Microsoft Store, one for a paying
+        client. Each store app went through real review, with the privacy
         policies, data declarations and rejections that come with it.
       </p>
+    </header>
+
+    <div class="rows reveal">
+      <a class="row" href="work/hushthem.html">
+        <img src="images/apps/hushthem-icon.webp" alt="" width="48" height="48" loading="lazy">
+        <div class="row-text">
+          <h3>HushThem <span>Call blocker, Android</span></h3>
+          <p>Inverts call blocking: nobody rings unless you said they could, and nothing about your calls leaves the phone.</p>
+        </div>
+        <span class="status live">Google Play</span>
+      </a>
+
+      <a class="row" href="work/spendpedia.html">
+        <img src="images/apps/spendpedia-icon.webp" alt="" width="48" height="48" loading="lazy">
+        <div class="row-text">
+          <h3>Spendpedia <span>Finance, Android</span></h3>
+          <p>Expense tracking with voice entry, AI categorisation, budgets, cloud sync and CSV/PDF export. Free, with a premium tier.</p>
+        </div>
+        <span class="status live">Google Play</span>
+      </a>
+
+      <a class="row" href="work/flaris.html">
+        <img src="images/apps/flaris-icon.webp" alt="" width="48" height="48" loading="lazy">
+        <div class="row-text">
+          <h3>Flaris <span>AR beauty, Android</span></h3>
+          <p>Augmented-reality makeup try-on with over 700 guided looks, matched to skin tone and face shape.</p>
+        </div>
+        <span class="status live">Google Play</span>
+      </a>
+
+      <a class="row" href="work/riverside-files.html">
+        <img src="images/apps/riverside-icon.webp" alt="" width="48" height="48" loading="lazy">
+        <div class="row-text">
+          <h3>Riverside Files <span>Idle game, Android</span></h3>
+          <p>An idle detective-agency tycoon. Hire investigators, take cases, and keep earning while the app is shut.</p>
+        </div>
+        <span class="status live">Google Play</span>
+      </a>
+
+      <a class="row" href="work/cuepaste.html">
+        <img src="images/apps/cuepaste-icon.webp" alt="" width="48" height="48" loading="lazy">
+        <div class="row-text">
+          <h3>CuePaste <span>Productivity, Windows</span></h3>
+          <p>A sequential clipboard queue. Copy several things in order, then paste them back one at a time, in that order.</p>
+        </div>
+        <span class="status live">Microsoft Store</span>
+      </a>
+
+      <a class="row" href="work/gym-management.html">
+        <span class="mono-tile" aria-hidden="true">GM</span>
+        <div class="row-text">
+          <h3>Gym management <span>Client work, Windows</span></h3>
+          <p>Members, plans, attendance and billing for a working gym, built to a paying client's brief.</p>
+        </div>
+        <span class="status">In delivery</span>
+      </a>
     </div>
 
-    <div class="grid grid-3 reveal">
-
-      <a class="card" href="work/hushthem.html">
-        <div class="card-top">
-          <img class="app-icon" src="images/apps/hushthem-icon.png" alt="" loading="lazy" width="46" height="46">
-          <div>
-            <h3>HushThem</h3>
-            <div class="meta">Call blocker · Android</div>
-          </div>
-        </div>
-        <p>Inverts call blocking: nobody rings unless you said they could, and
-           nothing about your calls ever leaves the phone.</p>
-        <div class="spacer"></div>
-        <span class="pill pill-live">Live on Google Play</span>
-        <p class="more">Read the case study →</p>
-      </a>
-
-      <a class="card" href="work/spendpedia.html">
-        <div class="card-top">
-          <img class="app-icon" src="images/apps/spendpedia-icon.png" alt="" loading="lazy" width="46" height="46">
-          <div>
-            <h3>Spendpedia</h3>
-            <div class="meta">Finance · Android</div>
-          </div>
-        </div>
-        <p>Expense tracking with voice entry, AI categorisation, budgets, cloud
-           sync and CSV/PDF export. Free tier plus a premium subscription.</p>
-        <div class="spacer"></div>
-        <span class="pill pill-live">Live on Google Play</span>
-        <p class="more">Read the case study →</p>
-      </a>
-
-      <a class="card" href="work/flaris.html">
-        <div class="card-top">
-          <img class="app-icon" src="images/apps/flaris-icon.png" alt="" loading="lazy" width="46" height="46">
-          <div>
-            <h3>Flaris</h3>
-            <div class="meta">AR beauty · Android</div>
-          </div>
-        </div>
-        <p>Augmented-reality makeup try-on with over 700 guided looks, matched
-           to skin tone and face shape and usable with any brand.</p>
-        <div class="spacer"></div>
-        <span class="pill pill-live">Live on Google Play</span>
-        <p class="more">Read the case study →</p>
-      </a>
-
-      <a class="card" href="work/cuepaste.html">
-        <div class="card-top">
-          <img class="app-icon" src="images/apps/cuepaste-icon.png" alt="" loading="lazy" width="46" height="46">
-          <div>
-            <h3>CuePaste</h3>
-            <div class="meta">Productivity · Windows</div>
-          </div>
-        </div>
-        <p>A sequential clipboard queue. Copy several things in order, paste
-           them back one at a time, in that order.</p>
-        <div class="spacer"></div>
-        <span class="pill pill-live">Live on Microsoft Store</span>
-        <p class="more">Read the case study →</p>
-      </a>
-
-      <a class="card" href="work/riverside-files.html">
-        <div class="card-top">
-          <img class="app-icon" src="images/apps/riverside-icon.png" alt="" loading="lazy" width="46" height="46">
-          <div>
-            <h3>Riverside Files</h3>
-            <div class="meta">Idle game · Android</div>
-          </div>
-        </div>
-        <p>An idle detective-agency tycoon. Hire investigators, take cases,
-           grow the agency — and keep earning while the app is shut.</p>
-        <div class="spacer"></div>
-        <span class="pill pill-live">Live on Google Play</span>
-        <p class="more">Read the case study →</p>
-      </a>
-
-      <a class="card" href="work/gym-management.html">
-        <div class="card-top">
-          <div class="app-icon mono-tile" aria-hidden="true">GM</div>
-          <div>
-            <h3>Gym management</h3>
-            <div class="meta">Client work · Windows</div>
-          </div>
-        </div>
-        <p>Members, plans, attendance and billing for a working gym. Built to a
-           paying client's brief, being delivered now.</p>
-        <div class="spacer"></div>
-        <span class="pill">In delivery</span>
-        <p class="more">Read the case study →</p>
-      </a>
-
-    </div>
-
-    <!-- Volunteering the limitation is what makes the rest of the page
-         believable, and it removes the sting of finding it out later. -->
-    <div class="candour reveal">
-      <p>
-        <strong>Straight answer before you ask:</strong> these are young
-        products, and none of them makes a living yet — Screenshotline is the
-        newest and takes its first customers this month. What they prove is
-        not that I can market. It is that I finish things, get them past
-        review and into production, and keep them running. That is the part
-        your project needs.
-      </p>
+    <!-- Real screens from the store apps. On a phone this is a sideways
+         swipe; on a desktop the strip just sits in a row. -->
+    <div class="screens reveal" tabindex="0" aria-label="Screens from the apps">
+      <figure><img src="images/apps/hushthem-2.webp" alt="HushThem blocked calls screen, working with WhatsApp and Telegram" width="480" height="853" loading="lazy"><figcaption>HushThem</figcaption></figure>
+      <figure><img src="images/apps/spendpedia-1.webp" alt="Spendpedia daily expenses screen" width="404" height="900" loading="lazy"><figcaption>Spendpedia</figcaption></figure>
+      <figure><img src="images/apps/flaris-1.webp" alt="Flaris makeup style picker" width="480" height="853" loading="lazy"><figcaption>Flaris</figcaption></figure>
+      <figure><img src="images/apps/spendpedia-4.webp" alt="Spendpedia analytics screen" width="404" height="900" loading="lazy"><figcaption>Spendpedia</figcaption></figure>
+      <figure><img src="images/apps/hushthem-3.webp" alt="HushThem: your important calls always get through" width="480" height="960" loading="lazy"><figcaption>HushThem</figcaption></figure>
+      <figure><img src="images/apps/flaris-2.webp" alt="Flaris skin tone and occasion questions" width="480" height="853" loading="lazy"><figcaption>Flaris</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section class="section" id="process" style="background:var(--card);border-block:1px solid var(--line)">
+<!-- Services and process are one section now: what I do, then how a project
+     with me runs. The old page split them and repeated itself. -->
+<section class="section section-tint" id="services">
   <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">How I work</p>
-      <h2>The real risk is someone disappearing at 60%</h2>
+    <header class="section-head reveal">
+      <h2>Hire me for the whole way to published</h2>
       <p class="lead">
-        It is why most people hesitate, and nobody says it out loud. So here is
-        how I take it off the table.
+        Four kinds of client work, each one already shipped.
       </p>
-    </div>
+    </header>
 
-    <div class="steps reveal">
-      <div class="step">
-        <span class="step-n">01</span>
-        <h3>You describe it</h3>
-        <p>A paragraph is enough. What it should do, who it is for. I will tell
-           you honestly if I am the wrong person — that answer costs you a day
-           instead of a month.</p>
-      </div>
-      <div class="step">
-        <span class="step-n">02</span>
-        <h3>Fixed scope, fixed price</h3>
-        <p>Within 48 hours you get written scope and a fixed number, not an
-           hourly estimate that grows. If the scope changes later, we agree the
-           change before it gets built.</p>
-      </div>
-      <div class="step">
-        <span class="step-n">03</span>
-        <h3>A build you can run, weekly</h3>
-        <p>Every week you get something installable, not a progress report. You
-           see the real thing early enough to change your mind while changing it
-           is still cheap.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="services">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">What I do</p>
-      <h2>Four things, each one already shipped</h2>
-      <p class="lead">
-        Every line below names the published product that proves it. That is
-        the whole point of the list.
-      </p>
-    </div>
-
-    <div class="grid grid-2 reveal">
+    <div class="services reveal">
       <div class="service">
         <h3>Mobile apps, idea to store</h3>
         <p>Flutter for Android and iOS. Design, build, listing, privacy policy,
-           data-safety declaration, submission and the review back-and-forth —
-           the whole way to published, not just to a build file.</p>
-        <p class="proof-line">→ Spendpedia · HushThem · Flaris · Riverside Files</p>
+           data-safety declaration, submission and the review back-and-forth,
+           until the app is live on the store.</p>
+        <p class="proof">Spendpedia, HushThem, Flaris, Riverside Files</p>
       </div>
 
       <div class="service">
@@ -361,57 +314,81 @@
         <p>Internal tools and business software that runs offline on a real
            machine in a real office. Installers, updates, and Microsoft Store
            publishing if you want it there.</p>
-        <p class="proof-line">→ CuePaste · gym management system</p>
+        <p class="proof">CuePaste, the gym management system</p>
       </div>
 
       <div class="service">
         <h3>APIs, extensions and developer tools</h3>
         <p>Web APIs that hold up under real traffic, and Chrome MV3 extensions
-           for workflows the browser makes painful — including the awkward
+           for workflows the browser makes painful, including the awkward
            parts: billing, abuse limits, content-script isolation, store policy.</p>
-        <p class="proof-line">→ Screenshotline (screenshot API) · Longrun (Chrome extension)</p>
+        <p class="proof">Screenshotline, Longrun</p>
       </div>
 
       <div class="service">
         <h3>AI features inside your product</h3>
-        <p>LLM logic built into something that already exists — categorisation,
+        <p>LLM logic built into something that already exists: categorisation,
            extraction, chat, summarisation. Scoped so it fails visibly instead
            of confidently making things up.</p>
-        <p class="proof-line">→ Spendpedia voice entry · Screenshotline's MCP server for AI agents</p>
+        <p class="proof">Spendpedia voice entry, Screenshotline's MCP server</p>
       </div>
+    </div>
+
+    <div class="process reveal" id="process">
+      <h3 class="process-title">The real risk with hiring a freelancer is that they disappear at 60%.</h3>
+      <ol class="timeline">
+        <li>
+          <h4>You describe it</h4>
+          <p>Tell me what it should do and who it is for. If I am the wrong
+             person, I say so, and that answer costs you a day instead of a month.</p>
+        </li>
+        <li>
+          <h4>Fixed scope, fixed price</h4>
+          <p>Within 48 hours you get a written scope and one fixed price.
+             Changes are agreed before they are built.</p>
+        </li>
+        <li>
+          <h4>A build you can run, weekly</h4>
+          <p>Every week you get a build you can install and try, so you can
+             change your mind while changing it is still cheap.</p>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
 
-<section class="section" id="about" style="background:var(--card);border-block:1px solid var(--line)">
+<section class="section" id="about">
   <div class="wrap">
-    <div class="about-grid reveal">
-      <img class="portrait" src="images/mubeen.png" alt="Mubeen Khan" width="220" height="220" loading="lazy">
-      <div>
-        <p class="eyebrow">About</p>
-        <h2>Most software never gets published. Mine does.</h2>
+    <div class="about reveal">
+      <h2>Most software never gets published. Mine does.</h2>
+      <div class="about-text">
         <p class="lead">
           I am Mohammed Abdul Mubeen Khan, a solo developer working from India.
         </p>
         <p>
-          The distance between a working prototype and something a stranger can
-          download is where most projects quietly die. Privacy policies,
+          The distance between a working prototype and something a stranger
+          can download is where most projects quietly die. Privacy policies,
           data-safety forms, permission justifications, trader verification,
           rejections that arrive with no explanation. I have crossed that
-          distance on Google Play, the Microsoft Store and the Chrome Web Store,
-          and I know what each of them asks for before it asks.
+          distance on Google Play, the Microsoft Store and the Chrome Web
+          Store, and I know what each of them asks for before it asks.
         </p>
         <p>
           Lately that has meant tools for people at work: Screenshotline for
           developers who need screenshots of the web without running headless
-          Chrome themselves, and Longrun for marketers who need Meta's Ad Library
-          to be usable. Narrow tools, done properly, run by the person who
-          built them.
+          Chrome themselves, and Longrun for marketers who need Meta's Ad
+          Library to be usable. Narrow tools, done properly, run by the person
+          who built them.
         </p>
         <p>
-          I work fast, and AI tooling is a large part of how — but I read
+          I work fast, and AI tooling is a large part of how. But I read
           everything that ships, because the person who has to fix it in month
-          six is me. Speed is not the pitch. Finishing is.
+          six is me.
+        </p>
+        <p class="elsewhere">
+          <a href="https://github.com/MAMubeenKhan" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.upwork.com/freelancers/~01b1a4192e5a8aa284" target="_blank" rel="noopener">Upwork ↗</a>
+          <a href="https://github.com/MAMubeenKhan/screenshotline" target="_blank" rel="noopener">Screenshotline source ↗</a>
         </p>
       </div>
     </div>
@@ -421,12 +398,16 @@
 <section class="section" id="contact">
   <div class="wrap">
     <div class="contact reveal">
-      <p class="eyebrow">Get in touch</p>
       <h2>Tell me what you want built</h2>
-      <p class="lead" style="max-width:50ch">
-        A paragraph is enough to start. I will tell you honestly whether I am
-        the right person, what it would take, and roughly what it would cost —
-        before you have committed to anything.
+      <p class="lead">
+        Email me a paragraph about it. Within one working day
+        I will tell you whether I can take it on, when I could start, and
+        roughly what it would cost. You do not commit to anything until then.
+      </p>
+
+      <p class="email-line">
+        <a class="email" href="mailto:mamubeenkhan@gmail.com?subject=Project%20enquiry">mamubeenkhan@gmail.com</a>
+        <button class="copy" type="button" data-copy="mamubeenkhan@gmail.com">Copy</button>
       </p>
 
       <div class="contact-actions">
@@ -434,29 +415,28 @@
         <a class="btn btn-line" href="https://wa.me/918328681249" target="_blank" rel="noopener">WhatsApp</a>
       </div>
 
-      <p class="small" style="margin:0">
-        mamubeenkhan@gmail.com · +91 83286 81249 · I reply within one working day.
-        I also take work through
-        <a href="https://www.upwork.com/freelancers/~01b1a4192e5a8aa284" target="_blank" rel="noopener">Upwork</a>
+      <p class="small">
+        +91 83286 81249. I also take work through <a href="https://www.upwork.com/freelancers/~01b1a4192e5a8aa284" target="_blank" rel="noopener">Upwork</a>
         if you would rather have escrow and contracts handled for you.
       </p>
     </div>
   </div>
 </section>
 
+</main>
+
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-row">
       <a href="#products">Products</a>
       <a href="#work">Work</a>
-      <a href="#process">How I work</a>
       <a href="#services">Services</a>
+      <a href="#about">About</a>
       <a href="#contact">Contact</a>
-      <a href="https://screenshotline.com/?ref=portfolio" target="_blank" rel="noopener">Screenshotline</a>
       <a href="https://github.com/MAMubeenKhan" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.upwork.com/freelancers/~01b1a4192e5a8aa284" target="_blank" rel="noopener">Upwork</a>
     </div>
-    <p style="margin:0">© <span id="yr">2026</span> Mohammed Abdul Mubeen Khan</p>
+    <p>© <span id="yr">2026</span> Mohammed Abdul Mubeen Khan</p>
   </div>
 </footer>
 
@@ -468,21 +448,29 @@
 <script>
 document.getElementById("yr").textContent = new Date().getFullYear();
 
+// Copy the email address. The label confirms it, then resets.
+document.querySelectorAll("[data-copy]").forEach(function (b) {
+  b.addEventListener("click", function () {
+    if (!navigator.clipboard) return;
+    navigator.clipboard.writeText(b.dataset.copy).then(function () {
+      b.textContent = "Copied";
+      setTimeout(function () { b.textContent = "Copy"; }, 1600);
+    });
+  });
+});
+
 // Scroll reveal. Anything never observed stays visible, so a failure here can
-// never hide content.
+// never hide content: the hidden state only applies once this script has run.
 (function () {
-  var els = document.querySelectorAll(".reveal");
   if (!("IntersectionObserver" in window) ||
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    els.forEach(function (el) { el.classList.add("in"); });
-    return;
-  }
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.documentElement.classList.add("js-reveal");
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
       if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
     });
   }, { rootMargin: "0px 0px -8% 0px", threshold: 0.05 });
-  els.forEach(function (el) { io.observe(el); });
+  document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
 })();
 </script>
 </body>

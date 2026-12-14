@@ -3,19 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CuePaste — Mubeen Khan</title>
+<title>CuePaste | Mubeen Khan</title>
 <meta name="description" content="A sequential clipboard queue. Copy five things in order, paste them back one at a time, in that order.">
-<meta property="og:title" content="CuePaste — Mubeen Khan">
+<meta property="og:title" content="CuePaste | Mubeen Khan">
 <meta property="og:description" content="A sequential clipboard queue. Copy five things in order, paste them back one at a time, in that order.">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#07080b">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f4f5f7">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"></noscript>
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -36,7 +37,7 @@
   <div class="case-head">
     <a class="back" href="../index.html#work">← All work</a>
     <div class="card-top">
-      <img class="app-icon" src="../images/apps/cuepaste-icon.png" alt="" width="64" height="64">
+      <img class="app-icon" src="../images/apps/cuepaste-icon.webp" alt="" width="64" height="64">
       <div>
         <h3 style="font-size:1rem;color:var(--ink-faint);font-weight:500;margin:0">Productivity · Windows</h3>
       </div>
@@ -50,7 +51,7 @@
   <div class="facts">
     <div><b>Platform</b><span>Windows 10 and 11</span></div>
     <div><b>Stack</b><span>Windows desktop, MSIX packaging</span></div>
-    <div><b>Role</b><span>Everything — design, build, packaging, certification</span></div>
+    <div><b>Role</b><span>Everything: design, build, packaging, certification</span></div>
     <div><b>Model</b><span>Microsoft Store</span></div>
   </div>
 
@@ -59,7 +60,7 @@
   <div class="prose">
     <h2>The problem</h2>
     <p>Moving several pieces of information between two windows means alt-tabbing once per item: copy, switch, paste, switch back, copy the next. Filling a form from a document, or moving fields between two systems, turns into dozens of pointless context switches.</p>
-    <p>Clipboard history managers exist, but they solve a different problem — they let you hunt back through what you copied. Nobody wants to hunt. You already know the order.</p>
+    <p>Clipboard history managers exist, but they solve a different problem: they let you hunt back through what you copied. Nobody wants to hunt. You already know the order.</p>
 
     <h2>What I built</h2>
     <ul>
@@ -67,8 +68,8 @@
       <li><strong>Stays out of the way.</strong> It is a small utility that sits behind the keyboard shortcuts you already use, rather than an app you open.</li>
     </ul>
 
-    <h2>The part that was actually hard</h2>
-    <p>Microsoft Store certification is a different discipline from Google Play — MSIX packaging, identity, capability declarations, and a certification pass that fails on details a web developer never encounters.</p>
+    <h2>The hard part</h2>
+    <p>Microsoft Store certification is a different discipline from Google Play: MSIX packaging, identity, capability declarations, and a certification pass that fails on details a web developer never encounters.</p>
     <p>Clipboard interception has to be careful. It sits in the path of everything a user copies, including passwords, so the correct behaviour is to hold as little as possible for as short a time as possible.</p>
 
     <h2>Where it is now</h2>

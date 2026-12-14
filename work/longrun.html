@@ -3,19 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Longrun — Mubeen Khan</title>
-<meta name="description" content="Makes Meta's Ad Library usable — sortable, filterable, exportable. The most technically demanding thing on this site.">
-<meta property="og:title" content="Longrun — Mubeen Khan">
-<meta property="og:description" content="Makes Meta's Ad Library usable — sortable, filterable, exportable. The most technically demanding thing on this site.">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#07080b">
+<title>Longrun | Mubeen Khan</title>
+<meta name="description" content="Makes Meta's Ad Library usable: sortable, filterable and exportable. The most technically demanding thing on this site.">
+<meta property="og:title" content="Longrun | Mubeen Khan">
+<meta property="og:description" content="Makes Meta's Ad Library usable: sortable, filterable and exportable. The most technically demanding thing on this site.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f4f5f7">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"></noscript>
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -36,22 +37,22 @@
   <div class="case-head">
     <a class="back" href="../index.html#products">← All products</a>
     <div class="card-top">
-      <img class="app-icon" src="../images/apps/adlib-icon.png" alt="" width="64" height="64">
+      <img class="app-icon" src="../images/apps/adlib-icon.webp" alt="" width="64" height="64">
       <div>
         <h3 style="font-size:1rem;color:var(--ink-faint);font-weight:500;margin:0">Chrome extension · MV3</h3>
       </div>
     </div>
     <h1>Longrun</h1>
-    <p class="lead">Makes Meta's Ad Library usable — sortable, filterable, exportable. The most technically demanding thing on this site.</p>
-    <p><span class="pill ">In store review</span></p>
-    
+    <p class="lead">Makes Meta's Ad Library usable: sortable, filterable and exportable. The most technically demanding thing on this site.</p>
+    <p><span class="pill pill-live">Live on the Chrome Web Store</span></p>
+    <div class="case-links"><a class="btn btn-line" href="https://chromewebstore.google.com/detail/longrun-%E2%80%94-meta-ad-library/ompljaipiidnjmflgbbohphhinicpebi" target="_blank" rel="noopener">Chrome Web Store ↗</a></div>
   </div>
 
   <div class="facts">
     <div><b>Platform</b><span>Chrome, Manifest V3</span></div>
     <div><b>Stack</b><span>TypeScript, React, Vite, CRXJS</span></div>
-    <div><b>Role</b><span>Everything — research, build, store submission</span></div>
-    <div><b>Status</b><span>In Chrome Web Store review</span></div>
+    <div><b>Role</b><span>Everything: research, build, store submission</span></div>
+    <div><b>Status</b><span>Live on the Chrome Web Store</span></div>
   </div>
 
   
@@ -64,18 +65,18 @@
     <h2>What I built</h2>
     <ul>
       <li><strong>Everything happens in the user's own browser.</strong> The extension reads the data the page has already loaded on the user's own session. No server ever contacts Meta. That is a legal posture, chosen up front, and the architecture is built around it rather than bolted on.</li>
-      <li><strong>Sort, filter, search</strong> across an advertiser's entire catalogue, including sorting by how long an ad has been running — the signal that actually indicates a competitor is spending money.</li>
-      <li><strong>Creative reuse detection</strong> — which creatives appear in more than one ad set, which is how you tell what is being scaled from what is being tested.</li>
+      <li><strong>Sort, filter, search</strong> across an advertiser's entire catalogue, including by how long an ad has been running, which is the clearest sign a competitor is spending money on it.</li>
+      <li><strong>Creative reuse detection:</strong> which creatives appear in more than one ad set. That is how you tell what is being scaled from what is being tested.</li>
       <li><strong>CSV export and bulk media download</strong>, throttled deliberately, because the requests are spent on the user's own session and a rate-limited account is a lost customer.</li>
     </ul>
 
-    <h2>The part that was actually hard</h2>
+    <h2>The hard part</h2>
     <p>The data comes from intercepting the page's own GraphQL responses, which means running code in two isolated JavaScript contexts and bridging them, with reconciliation counters so a dropped message can never look like an advertiser simply having fewer ads.</p>
-    <p>Meta's field names change without warning. Every one of them is quarantined in a single adapter file, and an 878-case fixture suite built from real captured traffic gates every change — so when the schema drifts, exactly one file needs editing and the tests say which line.</p>
+    <p>Meta's field names change without warning. Every one of them is quarantined in a single adapter file, and an 878-case fixture suite built from real captured traffic gates every change. When the schema drifts, exactly one file needs editing and the tests say which line.</p>
     <p>One measurement changed the whole product. Reach data exists only in a per-ad request, one ad at a time, so bulk reach estimation is not honestly possible on a user's own session. I measured that before building the feature and cut it, rather than shipping a number I could not stand behind.</p>
 
     <h2>Where it is now</h2>
-    <p>In review at the Chrome Web Store, launching free.</p>
+    <p>Live on the <a href="https://chromewebstore.google.com/detail/longrun-%E2%80%94-meta-ad-library/ompljaipiidnjmflgbbohphhinicpebi" target="_blank" rel="noopener">Chrome Web Store</a>.</p>
   </div>
 
   <div class="next">
